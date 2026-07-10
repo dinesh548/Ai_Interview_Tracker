@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "username": "Dinesh",
+        "password_hash": "212960bcac5e8256ac3a2e4251c9a91a0b61c3c6ddf07247c8646ff64cdedd5f",
+        "salt": "135d33bee7f21bac4f409f79101cbb88",
+        "full_name": "Dinesh Tellamekala",
+        "email": "22jk1a0597@gmail.com",
+        "phone": "630222jk1a0597@gmail.com",
+        "created_at": "2026-07-10 12:21:47"
+    },
+    {
+        "id": 2,
+        "username": "mahesh",
+        "password_hash": "b36c90a428eeff7364ef8cbdbe8764e0aef84f419def79c62c665ae8c2f91ca5",
+        "salt": "86d36170faebbb7437572796bd6bfad1",
+        "full_name": "Mahesh Malleboina",
+        "email": "mahi3mp@gmail.com",
+        "phone": "9014213518",
+        "created_at": "2026-07-10 12:29:28"
+    }
+]
